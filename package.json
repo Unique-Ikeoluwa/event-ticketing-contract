@@ -1,0 +1,24 @@
+{
+  "name": "todo-cont",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^4.0.11",
+    "@nomicfoundation/hardhat-verify": "^3.0.17",
+    "@types/node": "^22.19.19",
+    "ethers": "^6.16.0",
+    "hardhat": "^3.4.5",
+    "typescript": "~5.8.0"
+  },
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
+}
