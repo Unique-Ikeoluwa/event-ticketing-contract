@@ -1,40 +1,7 @@
-# School Management System Smart Contracts
+# Sample Hardhat 3 Beta Project (minimal)
 
-A decentralized School Management System built with Solidity for managing:
+This project has a minimal setup of Hardhat 3 Beta, without any plugins.
 
-- Staff administration
-- Timetable management
-- Student management
-- Role-based permissions
-- ERC20 school fee payment
-- NFT-based fee receipts
-- Student courses and results
+## What's included?
 
-The project is designed with modular smart contracts so they can be deployed separately and later integrated together.
-
----
-
-# Project Architecture
-
-AdminMgt Contract
-        ↓
-Manages:
-- Staff
-- Roles
-- Timetable
-
-StudentMgt Contract
-        ↓
-Manages:
-- Students
-- Courses
-- Results
-- Fees
-
-ERC20 Token Contract
-        ↓
-Used for school fee payment
-
-ERC721 NFT Contract
-        ↓
-Used as payment receipt NFT
+The project includes native support for TypeScript, Hardhat scripts, tasks, and support for Solidity compilation and tests.
